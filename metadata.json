@@ -1,0 +1,7 @@
+{
+  "name": "Gestor de Archivo Inteligente",
+  "description": "Aplicación para la gestión de inventario documental, automatización de folios y digitalización de expedientes mediante IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
